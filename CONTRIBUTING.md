@@ -1,0 +1,33 @@
+# Contributing to PadhaiSaathi
+
+PadhaiSaathi students ke dwara, students ke liye hai. Tumhara ek achha sawaal kisi aur student ke marks badha sakta hai.
+
+## Sawaal jodna
+
+`data/questions.json` mein is format mein sawaal jodo:
+
+```json
+{
+  "subject": "Biology",
+  "question": "Apna sawaal yahan likho",
+  "options": ["Pehla", "Doosra", "Teesra", "Chautha"],
+  "answer": 1,
+  "explanation": "Sahi jawab ki chhoti si wajah, simple bhasha mein"
+}
+```
+
+- `answer` sahi option ka number hai (1 se 4).
+- Mushkil Hindi shabdon ke saath English term bhi likho, jaise: अग्र अभिनति (Forward Bias).
+- Sawaal wahi rakho jo board pattern mein sach mein kaam aaye.
+
+## Flashcard jodna
+
+`data/flashcards.json` mein `subject`, `front` (sawaal) aur `back` (chhota jawab) jodo.
+
+## Pull request bhejne se pehle
+
+```bash
+python -m unittest discover -s tests
+```
+
+Saare tests pass hone chahiye.
