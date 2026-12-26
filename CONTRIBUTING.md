@@ -40,3 +40,7 @@ Saare tests pass hone chahiye.
 - Use the same subject spelling in all three JSON files. New subjects need at least ten questions, one flashcard and one topic. Avoid duplicate prompts because progress uses the subject and prompt as a key.
 - Run `python build.py` **before testing** and include the regenerated index.html. Never commit personal progress files.
 - Maintainers should check the reference, review the generated change, run the checks in README and try the offline file on a narrow screen before tagging a release. Document any changes to progress keys.
+
+## Previous paper sources
+
+Add one record per subject and exam year in `data/papers.json`. Open the source, check its subject and year against the listing, and include the source in your PR. Keep model, supplementary and quarterly papers separate from the main archive. Use HTTPS and review any new host before changing the allowlist in tests. Do not commit private copies. Check external links manually before release because automated tests run offline.

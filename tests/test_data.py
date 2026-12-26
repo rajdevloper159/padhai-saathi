@@ -48,3 +48,20 @@ class DataTests(unittest.TestCase):
         self.assertNotIn('<script src=', page)
         self.assertEqual((ROOT / 'index.html').read_text(encoding='utf-8'), page,
                          'Run python build.py after editing content or web sources')
+
+    def test_paper_catalog(self):
+        from urllib.parse import urlparse
+        papers = load('papers.json')
+        subjects = load('topics.json')
+        seen = set()
+        for row in papers:
+            self.assertIn(row['subject'], subjects)
+            pair = row['subject'], row['year']
+            self.assertNotIn(pair, seen)
+            seen.add(pair)
+            url = urlparse(row['url'])
+            self.assertEqual(url.scheme, 'https')
+            self.assertIn(url.hostname, {'docs.aglasem.com', 'collegedunia.com'})
+        for subject in ('Physics', 'Chemistry', 'Biology', 'English'):
+            for year in range(2022, 2027):
+                self.assertIn((subject, year), seen)

@@ -8,6 +8,21 @@
 
 PadhaiSaathi is an offline revision tool for Hindi-medium students who share devices or have limited connectivity. A teacher can distribute a single HTML file to a class. Students can use the same question bank from a Python terminal. No account, external fonts, analytics or API key required.
 
+## पुराने पेपर • Previous paper library
+
+**विषय चुनें → पेपर → साल चुनकर स्रोत का लिंक खोलें।** पेपर हल करने के बाद “हल किया” पर टिक करें। डाउनलोड की हुई PDF को उसी विषय में “मेरी ऑफलाइन PDF” से जोड़ें। केवल भरोसेमंद फ़ाइलें खोलें।
+
+| Subject | 2026 | 2025 | 2024 | 2023 | 2022 | 2020 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Biology | [Open](https://docs.aglasem.com/view/a689e212-9264-11f1-8bce-0aa932765c8b) | [Open](https://docs.aglasem.com/view/ccf48878-dfca-11f0-8986-0a5e36bc6706) | [Open](https://docs.aglasem.com/view/4dad2a62-f299-11ef-9777-0a5e36bc6706) | [Open](https://docs.aglasem.com/view/ca21261a-a3e5-11ee-84fb-0a5e36bc6706) | [Open](https://collegedunia.com/news/e-759-mp-board-12th-biology-question-paper-2022) | [Open](https://docs.aglasem.com/view/d824f424-1cf4-11eb-9ec8-02f21f5619c4) |
+| Chemistry | [Open](https://docs.aglasem.com/view/aa67ad06-9264-11f1-a96d-0aa932765c8b) | [Open](https://docs.aglasem.com/view/ccecf5e0-dfca-11f0-af9a-0a5e36bc6706) | [Open](https://docs.aglasem.com/view/4dc395ae-f299-11ef-a6a7-0a5e36bc6706) | [Open](https://docs.aglasem.com/view/cbd3253a-a3e5-11ee-a59b-0a5e36bc6706) | [Open](https://collegedunia.com/news/e-759-mp-board-12th-chemistry-question-paper-2022) | [Open](https://docs.aglasem.com/view/c8ffde50-1cf4-11eb-9a3a-02f21f5619c4) |
+| English | [Open](https://docs.aglasem.com/view/af693e1e-9264-11f1-ac30-0aa932765c8b) | [Open](https://docs.aglasem.com/view/cf391f4a-dfca-11f0-ae16-0a5e36bc6706) | [Open](https://docs.aglasem.com/view/514a8db8-f299-11ef-8b7c-0a5e36bc6706) | [Open](https://docs.aglasem.com/view/cc4043b8-a3e5-11ee-ad60-0a5e36bc6706) | [Open](https://collegedunia.com/news/e-759-mp-board-12th-english-question-paper-2022) | [Open](https://docs.aglasem.com/view/0d37457c-1cf5-11eb-a554-02f21f5619c4) |
+| Physics | [Open](https://docs.aglasem.com/view/b784e31e-9264-11f1-9c55-0aa932765c8b) | [Open](https://docs.aglasem.com/view/d2aa950a-dfca-11f0-8f43-0a5e36bc6706) | [Open](https://docs.aglasem.com/view/554f3c56-f299-11ef-aef1-0a5e36bc6706) | [Open](https://docs.aglasem.com/view/ce9893d6-a3e5-11ee-8ab2-0a5e36bc6706) | [Open](https://collegedunia.com/news/e-759-mp-board-12th-physics-question-paper-2022) | [Open](https://docs.aglasem.com/view/dce4a04a-1cf4-11eb-af71-02f21f5619c4) |
+
+These links open third-party document pages from AglaSem and Collegedunia. Internet is required for the links. Downloads may require sign-in. The catalog identifies years by the publisher listing. The 2020 English paper is English General. Older syllabi may differ. No external paper is bundled or covered by this project's MIT license.
+
+**Local copies** work for all five subjects, including NSQF IT, where no confirmed external source is listed yet. The browser stores one PDF per subject and year in IndexedDB. Nothing is uploaded. Anyone sharing the browser profile may see those copies. Keep the original files because clearing browser data can erase them. Removing a copy leaves the original file untouched.
+
 ## Practice library
 
 | Subject | Practice examples |
