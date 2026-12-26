@@ -1,7 +1,7 @@
 """PadhaiSaathi - MP Board Hindi-medium revision toolkit.
 
 Features:
-  1. Subject-wise quiz (NSQF IT, Biology, Physics)
+  1. Subject-wise quiz across the shared question bank
   2. Flashcards for quick revision
   3. Marks-target planner (objective secure -> subjective needed)
   4. Important topics list with a done-tracker saved to progress.json
@@ -157,3 +157,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

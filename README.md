@@ -1,40 +1,61 @@
-# PadhaiSaathi — MP Board Hindi Revision Toolkit
+# PadhaiSaathi
 
-Hindi-medium board students ke liye ek free, open-source revision toolkit. English-medium students ke liye bahut saare apps hain, lekin Hindi-medium MP Board students ke liye unke apne pattern — objective marks, 2/3/4 marks ke subjective sawaal, aur baar-baar repeat hone wale topics — ke hisaab se bana tool mushkil se milta hai. PadhaiSaathi wahi khaali jagah bharne ki koshish hai.
+**कक्षा 12 • MP Board • हिन्दी और Hinglish में रिवीजन**
 
-## Features
+[Download the offline app](https://github.com/rajdevloper159/padhai-saathi/raw/refs/heads/main/index.html) · [Report a wrong answer](https://github.com/rajdevloper159/padhai-saathi/issues/new?template=correction.md) · [Contribute](CONTRIBUTING.md)
 
-1. **Subject-wise quiz** — NSQF IT, Biology aur Physics ke sawaal, har galat jawab par chhoti explanation ke saath.
-2. **Flashcards** — exam se pehle tez revision ke liye sawaal-jawab cards.
-3. **Marks-target planner** — agar objective marks pakke hain, to target tak pahunchne ke liye subjective mein kitne marks chahiye, ye turant bata deta hai. Example: Biology target 60, objective secure 28, subjective kul 42 → subjective mein 32 marks chahiye.
-4. **Important topics + pakka-tracker** — repeat hone wale topics ki list, aur jo topic pakka ho jaye use mark karke progress save karna.
+फोन या कंप्यूटर पर **index.html** डाउनलोड करके ब्राउज़र में खोलें। पहले Biology का एक सवाल हल करें। अगर जवाब गलत हुआ, तो **गलतियाँ** में जाकर दोबारा कोशिश करें। सही जवाब देने पर वह सवाल इस सूची से हट जाएगा।
 
-## Kaise chalaye?
+PadhaiSaathi is an offline revision tool for Hindi-medium students who share devices or have limited connectivity. A teacher can distribute a single HTML file to a class. Students can use the same question bank from a Python terminal. No account, external fonts, analytics or API key required.
 
-Python 3 chahiye, koi extra library nahi.
+## Practice library
 
-```bash
+| Subject | Practice examples |
+| --- | --- |
+| Biology | Pollination, inheritance, microbes |
+| Chemistry | Solutions, electrochemistry, kinetics |
+| Physics | Rectifiers, optics, electromagnetic induction |
+| English | Grammar, voice, Flamingo prose and poetry |
+| NSQF IT | SQL, testing, Python, data structures |
+
+The initial five-subject edition includes 50 MCQs with explanations and 14 flashcards. These are practice materials, not official MPBSE papers, verified past questions or predictions. Coverage is partial. Please report ambiguous wording or incorrect answers with a textbook reference.
+
+## How revision works
+
+- **क्विज़** shuffles questions. The summary shows the latest result per question. The round score counts answers in that round alone.
+- **गलतियाँ** collects missed questions for the selected subject across rounds.
+- **कार्ड** schedules another review after 10 minutes for forgotten cards. Remembered cards return after 1, 3, 7, 14 and then 30 days. Reopen the tab to refresh due cards.
+- **टॉपिक** tracks completed topics. Uncheck one to revisit it.
+- **लक्ष्य** estimates the written marks needed. For example, a target of 60 with 28 expected objective marks requires 32 of 42 written marks. Set your own values for your paper.
+
+Browser progress uses local storage. It may be shared on the same device and browser profile. Clearing site data, moving the file or using a private browser can lose progress. Local file storage support varies. The Python CLI keeps its own topic checklist in progress.json.
+
+## Run and develop
+
+Download [index.html](index.html) and open it in a JavaScript-enabled browser, or run the CLI with Python 3.10+ from the project root.
+
+```sh
 python main.py
 ```
 
-## Tests
+The CLI offers quizzes, cards, a planner and topic tracking. Mistake review and scheduled cards are web features. Both interfaces read the same source content in [data](data).
 
-```bash
-python -m unittest discover -s tests
+```sh
+python build.py
+python -m unittest discover -s tests -v
+node --check web/app.js
 ```
 
-## Apne sawaal jodein
+Edit the HTML template and JavaScript in [web](web), then rebuild. The standard-library tests check planner arithmetic, subject coverage, content structure and that the portable app matches its sources. For optional offline browser tests in a development environment run
 
-Saare sawaal `data/questions.json`, flashcards `data/flashcards.json` aur topics `data/topics.json` mein hain. Students apne subject ke sawaal jodkar pull request bhej sakte hain — dekho [CONTRIBUTING.md](CONTRIBUTING.md).
+```sh
+python -m pip install playwright
+python -m playwright install chromium --only-shell
+python tests/browser_check.py
+```
 
-## Roadmap
+## Help improve the project
 
-- Aur subjects: Chemistry, English, Hindi, Maths
-- Har subject ke 100+ sawaal, pichhle saalon ke papers ke pattern par
-- Spaced revision: jo topic bhoolne wala hai, use sahi samay par dobara dikhana
-- Mobile-friendly web version, bina internet ke chalne wala
-- Doosre boards (UP, Bihar, Rajasthan) ke Hindi-medium students ke liye support
+Try one subject on your phone. Tell us which explanation was confusing or which control was hard to use. Avoid sharing student names, marksheets or personal details. Contributors can start with one reviewed question or improve Hindi wording in an existing card. See [the contribution guide](CONTRIBUTING.md).
 
-## License
-
-MIT License — koi bhi ise free mein use, copy aur improve kar sakta hai.
+Next priorities are teacher review of answer keys, more chapter coverage and accessible keyboard navigation testing. [MIT license](LICENSE).

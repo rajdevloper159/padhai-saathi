@@ -1,33 +1,50 @@
 import json
 import unittest
-from pathlib import Path
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+from build import render, ROOT
 
 
 def load(name):
-    with (DATA_DIR / name).open(encoding="utf-8") as file:
-        return json.load(file)
+    return json.loads((ROOT / 'data' / name).read_text(encoding='utf-8'))
 
 
 class DataTests(unittest.TestCase):
     def test_questions_are_valid(self):
-        questions = load("questions.json")
-        self.assertGreaterEqual(len(questions), 20)
-        for question in questions:
-            self.assertEqual(len(question["options"]), 4)
-            self.assertIn(question["answer"], (1, 2, 3, 4))
-            self.assertTrue(question["explanation"])
+        seen = set()
+        for q in load('questions.json'):
+            pair = q['subject'], q['question'].strip()
+            self.assertNotIn(pair, seen)
+            seen.add(pair)
+            self.assertTrue(pair[1] and q['explanation'].strip())
+            self.assertEqual(len(q['options']), 4)
+            answers = {opt.strip().casefold() for opt in q['options']}
+            self.assertEqual(len(answers), 4)
+            self.assertNotIn('', answers)
+            self.assertIs(type(q['answer']), int)
+            self.assertIn(q['answer'], range(1, 5))
 
-    def test_three_subjects_present(self):
-        subjects = {q["subject"] for q in load("questions.json")}
-        self.assertEqual(subjects, {"NSQF IT", "Biology", "Physics"})
+    def test_subject_coverage(self):
+        topics = load('topics.json')
+        self.assertTrue({'Biology', 'Physics', 'Chemistry', 'English', 'NSQF IT'} <= set(topics))
+        for filename in ('questions.json', 'flashcards.json'):
+            items = load(filename)
+            self.assertEqual(set(topics), {item['subject'] for item in items})
+        for subject, names in topics.items():
+            self.assertTrue(names and all(name.strip() for name in names))
+            self.assertEqual(len(names), len(set(names)))
+            self.assertGreaterEqual(sum(q['subject'] == subject for q in load('questions.json')), 10)
 
-    def test_flashcards_and_topics(self):
-        self.assertGreaterEqual(len(load("flashcards.json")), 5)
-        topics = load("topics.json")
-        self.assertEqual(set(topics), {"NSQF IT", "Biology", "Physics"})
+    def test_cards(self):
+        seen = set()
+        for card in load('flashcards.json'):
+            pair = card['subject'], card['front'].strip()
+            self.assertTrue(pair[1] and card['back'].strip())
+            self.assertNotIn(pair, seen)
+            seen.add(pair)
 
-
-if __name__ == "__main__":
-    unittest.main()
+    def test_offline_build_is_current(self):
+        page = render()
+        self.assertNotIn('/*BANK*/', page)
+        self.assertNotIn('<script src=', page)
+        self.assertEqual((ROOT / 'index.html').read_text(encoding='utf-8'), page,
+                         'Run python build.py after editing content or web sources')

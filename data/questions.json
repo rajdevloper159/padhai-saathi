@@ -1,1 +1,602 @@
-[{"answer":1,"explanation":"DBMS data ko store, manage aur retrieve karne ka system hai.","options":["Database Management System","Data Backup Management Software","Digital Book Management System","Database Making System"],"question":"DBMS ka poora naam kya hai?","subject":"NSQF IT"},{"answer":2,"explanation":"GRANT permission deta hai, REVOKE wapas leta hai.","options":["REVOKE","GRANT","DELETE","SELECT"],"question":"SQL mein permission dene ki command kaunsi hai?","subject":"NSQF IT"},{"answer":2,"explanation":"Black Box mein bahar se input-output check hota hai.","options":["White Box","Black Box","Unit","Integration"],"question":"ATM se output check karna, bina code dekhe, kaunsi testing hai?","subject":"NSQF IT"},{"answer":3,"explanation":"White Box mein andar ka code dekhkar testing hoti hai.","options":["Black Box","Acceptance","White Box","System"],"question":"Code kholkar har line check karna kaunsi testing hai?","subject":"NSQF IT"},{"answer":2,"explanation":"Har pass mein bache hue mein se sabse chhota aage aata hai.","options":["Sabse bada aakhir mein","Sabse chhota chun kar aage","List ulti karna","Do list jodna"],"question":"Selection Sort mein pehle kya hota hai?","subject":"NSQF IT"},{"answer":2,"explanation":"Last In, First Out. PUSH daalta hai, POP nikaalta hai.","options":["FIFO","LIFO","Random","Alphabetical"],"question":"Stack kis principle par kaam karta hai?","subject":"NSQF IT"},{"answer":3,"explanation":"r read, w write, a append.","options":["w","a","r","x"],"question":"Python mein file padhne ka mode kaunsa hai?","subject":"NSQF IT"},{"answer":1,"explanation":"Risky code try mein, error wala code except mein.","options":["try/except","if/else","for/while","def/return"],"question":"Python mein error sambhalne ka block kaunsa hai?","subject":"NSQF IT"},{"answer":1,"explanation":"AIDS, HIV (Human Immunodeficiency Virus) से होता है।","options":["HIV","HBV","Polio virus","Influenza virus"],"question":"AIDS किस वायरस से होता है?","subject":"Biology"},{"answer":2,"explanation":"Taq polymerase गरम तापमान पर भी काम करता है।","options":["लाइगेज़","टैक पॉलीमरेज़","एमाइलेज़","लाइपेज़"],"question":"PCR में DNA की नई लड़ी बनाने वाला एंजाइम कौनसा है?","subject":"Biology"},{"answer":2,"explanation":"Pollination में परागकण anther से stigma तक पहुँचता है।","options":["बीज बनना","परागकण का वर्तिकाग्र तक पहुँचना","फल पकना","जड़ बढ़ना"],"question":"परागण (Pollination) का अर्थ है?","subject":"Biology"},{"answer":2,"explanation":"बायोगैस में मुख्यतः मीथेन होती है, इसलिए वह जलती है।","options":["ऑक्सीजन","मीथेन","नाइट्रोजन","हाइड्रोजन"],"question":"बायोगैस में सबसे ज़्यादा कौनसी गैस होती है?","subject":"Biology"},{"answer":2,"explanation":"Copper-T एक अस्थायी अंतर्गर्भाशयी उपाय है।","options":["नसबंदी","कॉपर-T","गर्भाशय निकालना","कोई नहीं"],"question":"गर्भनिरोधक का अस्थायी उपाय कौनसा है?","subject":"Biology"},{"answer":3,"explanation":"उत्पादक सबसे नीचे होते हैं, ऊर्जा ऊपर जाते-जाते घटती है।","options":["शेर","हिरण","उत्पादक (पौधे)","लोमड़ी"],"question":"ऊर्जा पिरामिड में सबसे नीचे कौन होते हैं?","subject":"Biology"},{"answer":1,"explanation":"Lactobacillus दूध को दही में बदलता है।","options":["लैक्टोबैसिलस","राइज़ोबियम","एज़ोटोबैक्टर","क्लॉस्ट्रिडियम"],"question":"दही जमाने में कौनसा जीवाणु मदद करता है?","subject":"Biology"},{"answer":1,"explanation":"MTP का अर्थ है चिकित्सीय गर्भसमापन।","options":["Medical Termination of Pregnancy","Monthly Test Program","Medical Treatment Plan","Mother Training Program"],"question":"MTP का पूरा नाम क्या है?","subject":"Biology"},{"answer":2,"explanation":"Rectifier AC को DC में बदलता है।","options":["DC को AC बनाता है","AC को DC बनाता है","वोल्टेज बढ़ाता है","धारा रोकता है"],"question":"दिष्टकारी (Rectifier) क्या करता है?","subject":"Physics"},{"answer":2,"explanation":"अर्ध-तरंग में 1, पूर्ण-तरंग में 2 डायोड।","options":["1","2","3","4"],"question":"पूर्ण-तरंग दिष्टकारी में कितने डायोड होते हैं?","subject":"Physics"},{"answer":2,"explanation":"बदलता flux चाहिए, जो सिर्फ़ AC देता है।","options":["सिर्फ़ DC","सिर्फ़ AC","दोनों पर","किसी पर नहीं"],"question":"ट्रांसफॉर्मर किस पर काम करता है?","subject":"Physics"},{"answer":2,"explanation":"TIR के लिए सघन से हल्का माध्यम और कोण क्रांतिक कोण से बड़ा चाहिए।","options":["हल्के से सघन माध्यम में","सघन से हल्के माध्यम में, क्रांतिक कोण से बड़े कोण पर","हर कोण पर","केवल दर्पण में"],"question":"पूर्ण आंतरिक परावर्तन कब होता है?","subject":"Physics"},{"answer":2,"explanation":"Einstein ने photon की धारणा से इसे समझाया।","options":["न्यूटन","आइंस्टीन","बोर","रदरफोर्ड"],"question":"प्रकाश-विद्युत प्रभाव किसने समझाया?","subject":"Physics"},{"answer":2,"explanation":"Forward bias में अवक्षय परत पतली होती है और धारा बहती है।","options":["धारा रुक जाती है","धारा आसानी से बहती है","डायोड जल जाता है","कुछ नहीं होता"],"question":"PN संधि में अग्र अभिनति (Forward Bias) में क्या होता है?","subject":"Physics"},{"answer":1,"explanation":"Wheatstone bridge अज्ञात resistance मापता है।","options":["अज्ञात प्रतिरोध मापने","तापमान मापने","धारा बढ़ाने","प्रकाश मापने"],"question":"व्हीटस्टोन सेतु किसके लिए उपयोग होता है?","subject":"Physics"},{"answer":1,"explanation":"प्रेरित धारा अपने कारण का विरोध करती है।","options":["प्रेरित धारा की दिशा","ध्वनि की चाल","ऊष्मा","दाब"],"question":"लेंज़ का नियम किससे संबंधित है?","subject":"Physics"}]
+[
+  {
+    "answer": 1,
+    "explanation": "DBMS data ko store, manage aur retrieve karne ka system hai.",
+    "options": [
+      "Database Management System",
+      "Data Backup Management Software",
+      "Digital Book Management System",
+      "Database Making System"
+    ],
+    "question": "DBMS ka poora naam kya hai?",
+    "subject": "NSQF IT"
+  },
+  {
+    "answer": 2,
+    "explanation": "GRANT permission deta hai, REVOKE wapas leta hai.",
+    "options": [
+      "REVOKE",
+      "GRANT",
+      "DELETE",
+      "SELECT"
+    ],
+    "question": "SQL mein permission dene ki command kaunsi hai?",
+    "subject": "NSQF IT"
+  },
+  {
+    "answer": 2,
+    "explanation": "Black Box mein bahar se input-output check hota hai.",
+    "options": [
+      "White Box",
+      "Black Box",
+      "Unit",
+      "Integration"
+    ],
+    "question": "ATM se output check karna, bina code dekhe, kaunsi testing hai?",
+    "subject": "NSQF IT"
+  },
+  {
+    "answer": 3,
+    "explanation": "White Box mein andar ka code dekhkar testing hoti hai.",
+    "options": [
+      "Black Box",
+      "Acceptance",
+      "White Box",
+      "System"
+    ],
+    "question": "Code kholkar har line check karna kaunsi testing hai?",
+    "subject": "NSQF IT"
+  },
+  {
+    "answer": 2,
+    "explanation": "Har pass mein bache hue mein se sabse chhota aage aata hai.",
+    "options": [
+      "Sabse bada aakhir mein",
+      "Sabse chhota chun kar aage",
+      "List ulti karna",
+      "Do list jodna"
+    ],
+    "question": "Selection Sort mein pehle kya hota hai?",
+    "subject": "NSQF IT"
+  },
+  {
+    "answer": 2,
+    "explanation": "Last In, First Out. PUSH daalta hai, POP nikaalta hai.",
+    "options": [
+      "FIFO",
+      "LIFO",
+      "Random",
+      "Alphabetical"
+    ],
+    "question": "Stack kis principle par kaam karta hai?",
+    "subject": "NSQF IT"
+  },
+  {
+    "answer": 3,
+    "explanation": "r read, w write, a append.",
+    "options": [
+      "w",
+      "a",
+      "r",
+      "x"
+    ],
+    "question": "Python mein file padhne ka mode kaunsa hai?",
+    "subject": "NSQF IT"
+  },
+  {
+    "answer": 1,
+    "explanation": "Risky code try mein, error wala code except mein.",
+    "options": [
+      "try/except",
+      "if/else",
+      "for/while",
+      "def/return"
+    ],
+    "question": "Python mein error sambhalne ka block kaunsa hai?",
+    "subject": "NSQF IT"
+  },
+  {
+    "answer": 1,
+    "explanation": "AIDS, HIV (Human Immunodeficiency Virus) से होता है।",
+    "options": [
+      "HIV",
+      "HBV",
+      "Polio virus",
+      "Influenza virus"
+    ],
+    "question": "AIDS किस वायरस से होता है?",
+    "subject": "Biology"
+  },
+  {
+    "answer": 2,
+    "explanation": "Taq polymerase गरम तापमान पर भी काम करता है।",
+    "options": [
+      "लाइगेज़",
+      "टैक पॉलीमरेज़",
+      "एमाइलेज़",
+      "लाइपेज़"
+    ],
+    "question": "PCR में DNA की नई लड़ी बनाने वाला एंजाइम कौनसा है?",
+    "subject": "Biology"
+  },
+  {
+    "answer": 2,
+    "explanation": "Pollination में परागकण anther से stigma तक पहुँचता है।",
+    "options": [
+      "बीज बनना",
+      "परागकण का वर्तिकाग्र तक पहुँचना",
+      "फल पकना",
+      "जड़ बढ़ना"
+    ],
+    "question": "परागण (Pollination) का अर्थ है?",
+    "subject": "Biology"
+  },
+  {
+    "answer": 2,
+    "explanation": "बायोगैस में मुख्यतः मीथेन होती है, इसलिए वह जलती है।",
+    "options": [
+      "ऑक्सीजन",
+      "मीथेन",
+      "नाइट्रोजन",
+      "हाइड्रोजन"
+    ],
+    "question": "बायोगैस में सबसे ज़्यादा कौनसी गैस होती है?",
+    "subject": "Biology"
+  },
+  {
+    "answer": 2,
+    "explanation": "Copper-T एक अस्थायी अंतर्गर्भाशयी उपाय है।",
+    "options": [
+      "नसबंदी",
+      "कॉपर-T",
+      "गर्भाशय निकालना",
+      "कोई नहीं"
+    ],
+    "question": "गर्भनिरोधक का अस्थायी उपाय कौनसा है?",
+    "subject": "Biology"
+  },
+  {
+    "answer": 3,
+    "explanation": "उत्पादक सबसे नीचे होते हैं, ऊर्जा ऊपर जाते-जाते घटती है।",
+    "options": [
+      "शेर",
+      "हिरण",
+      "उत्पादक (पौधे)",
+      "लोमड़ी"
+    ],
+    "question": "ऊर्जा पिरामिड में सबसे नीचे कौन होते हैं?",
+    "subject": "Biology"
+  },
+  {
+    "answer": 1,
+    "explanation": "Lactobacillus दूध को दही में बदलता है।",
+    "options": [
+      "लैक्टोबैसिलस",
+      "राइज़ोबियम",
+      "एज़ोटोबैक्टर",
+      "क्लॉस्ट्रिडियम"
+    ],
+    "question": "दही जमाने में कौनसा जीवाणु मदद करता है?",
+    "subject": "Biology"
+  },
+  {
+    "answer": 1,
+    "explanation": "MTP का अर्थ है चिकित्सीय गर्भसमापन।",
+    "options": [
+      "Medical Termination of Pregnancy",
+      "Monthly Test Program",
+      "Medical Treatment Plan",
+      "Mother Training Program"
+    ],
+    "question": "MTP का पूरा नाम क्या है?",
+    "subject": "Biology"
+  },
+  {
+    "answer": 2,
+    "explanation": "Rectifier AC को DC में बदलता है।",
+    "options": [
+      "DC को AC बनाता है",
+      "AC को DC बनाता है",
+      "वोल्टेज बढ़ाता है",
+      "धारा रोकता है"
+    ],
+    "question": "दिष्टकारी (Rectifier) क्या करता है?",
+    "subject": "Physics"
+  },
+  {
+    "answer": 2,
+    "explanation": "सेंटर-टैप परिपथ में दो डायोड बारी-बारी से चालन करते हैं। ब्रिज परिपथ में चार होते हैं।",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "question": "सेंटर-टैप ट्रांसफॉर्मर वाले पारंपरिक पूर्ण-तरंग दिष्टकारी में कितने डायोड होते हैं?",
+    "subject": "Physics"
+  },
+  {
+    "answer": 2,
+    "explanation": "बदलता flux चाहिए, जो सिर्फ़ AC देता है।",
+    "options": [
+      "सिर्फ़ DC",
+      "सिर्फ़ AC",
+      "दोनों पर",
+      "किसी पर नहीं"
+    ],
+    "question": "ट्रांसफॉर्मर किस पर काम करता है?",
+    "subject": "Physics"
+  },
+  {
+    "answer": 2,
+    "explanation": "TIR के लिए सघन से हल्का माध्यम और कोण क्रांतिक कोण से बड़ा चाहिए।",
+    "options": [
+      "हल्के से सघन माध्यम में",
+      "सघन से हल्के माध्यम में, क्रांतिक कोण से बड़े कोण पर",
+      "हर कोण पर",
+      "केवल दर्पण में"
+    ],
+    "question": "पूर्ण आंतरिक परावर्तन कब होता है?",
+    "subject": "Physics"
+  },
+  {
+    "answer": 2,
+    "explanation": "Einstein ने photon की धारणा से इसे समझाया।",
+    "options": [
+      "न्यूटन",
+      "आइंस्टीन",
+      "बोर",
+      "रदरफोर्ड"
+    ],
+    "question": "प्रकाश-विद्युत प्रभाव किसने समझाया?",
+    "subject": "Physics"
+  },
+  {
+    "answer": 2,
+    "explanation": "Forward bias में अवक्षय परत पतली होती है और धारा बहती है।",
+    "options": [
+      "धारा रुक जाती है",
+      "धारा आसानी से बहती है",
+      "डायोड जल जाता है",
+      "कुछ नहीं होता"
+    ],
+    "question": "PN संधि में अग्र अभिनति (Forward Bias) में क्या होता है?",
+    "subject": "Physics"
+  },
+  {
+    "answer": 1,
+    "explanation": "Wheatstone bridge अज्ञात resistance मापता है।",
+    "options": [
+      "अज्ञात प्रतिरोध मापने",
+      "तापमान मापने",
+      "धारा बढ़ाने",
+      "प्रकाश मापने"
+    ],
+    "question": "व्हीटस्टोन सेतु किसके लिए उपयोग होता है?",
+    "subject": "Physics"
+  },
+  {
+    "answer": 1,
+    "explanation": "प्रेरित धारा अपने कारण का विरोध करती है।",
+    "options": [
+      "प्रेरित धारा की दिशा",
+      "ध्वनि की चाल",
+      "ऊष्मा",
+      "दाब"
+    ],
+    "question": "लेंज़ का नियम किससे संबंधित है?",
+    "subject": "Physics"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "मोललता में विलेय के मोल किससे भाग देते हैं?",
+    "options": [
+      "विलयन का आयतन (L)",
+      "विलायक का द्रव्यमान (kg)",
+      "विलेय का द्रव्यमान (g)",
+      "विलयन का द्रव्यमान (kg)"
+    ],
+    "answer": 2,
+    "explanation": "मोललता प्रति किलोग्राम विलायक में विलेय के मोल है।"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "आदर्श विलयन में घटक A का आंशिक वाष्प दाब क्या है?",
+    "options": [
+      "xₐ p°ₐ",
+      "p°ₐ + xₐ",
+      "p°ₐ − xₐ",
+      "केवल xₐ"
+    ],
+    "answer": 1,
+    "explanation": "राउल्ट के नियम में शुद्ध घटक के वाष्प दाब को उसके मोल अंश से गुणा करते हैं।"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "गैल्वैनिक सेल में ऑक्सीकरण कहाँ होता है?",
+    "options": [
+      "कैथोड",
+      "लवण सेतु",
+      "ऐनोड",
+      "वोल्टमीटर"
+    ],
+    "answer": 3,
+    "explanation": "ऐनोड पर पदार्थ इलेक्ट्रॉन त्यागता है।"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "प्रथम कोटि अभिक्रिया के वेग स्थिरांक की इकाई कौन सी है यदि समय सेकंड में हो?",
+    "options": [
+      "mol L⁻¹ s⁻¹",
+      "L mol⁻¹ s⁻¹",
+      "s",
+      "s⁻¹"
+    ],
+    "answer": 4,
+    "explanation": "वेग को सांद्रता से भाग देने पर समय का व्युत्क्रम बचता है।"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "उत्प्रेरक वैकल्पिक मार्ग देकर किसे घटाता है?",
+    "options": [
+      "सक्रियण ऊर्जा",
+      "साम्य स्थिरांक",
+      "उत्पाद का मोलर द्रव्यमान",
+      "अभिक्रिया का एन्थैल्पी परिवर्तन"
+    ],
+    "answer": 1,
+    "explanation": "कम ऊर्जा बाधा वाले मार्ग से अभिक्रिया तेज होती है।"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "[Co(NH₃)₆]³⁺ में Co की ऑक्सीकरण अवस्था क्या है?",
+    "options": [
+      "+1",
+      "+2",
+      "+3",
+      "+6"
+    ],
+    "answer": 3,
+    "explanation": "NH₃ उदासीन है, इसलिए संकुल का पूरा आवेश Co की ऑक्सीकरण अवस्था देता है।"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "प्रोटीन में अमीनो अम्लों को कौन सा बंध जोड़ता है?",
+    "options": [
+      "ग्लाइकोसिडिक",
+      "पेप्टाइड",
+      "फॉस्फोडाइएस्टर",
+      "आयनिक"
+    ],
+    "answer": 2,
+    "explanation": "एक अमीनो अम्ल का कार्बोक्सिल समूह दूसरे के अमीनो समूह से –CO–NH– कड़ी बनाता है।"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "कौन सा ऐल्डिहाइड कैनिज़ारो अभिक्रिया देता है?",
+    "options": [
+      "एथेनैल",
+      "प्रोपेनैल",
+      "ब्यूटेनैल",
+      "मेथेनैल"
+    ],
+    "answer": 4,
+    "explanation": "मेथेनैल में अल्फा हाइड्रोजन नहीं होता।"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "लवण सेतु का मुख्य काम क्या है?",
+    "options": [
+      "इलेक्ट्रॉन बनाना",
+      "आयनों के प्रवाह से विद्युत उदासीनता बनाए रखना",
+      "ताप बढ़ाना",
+      "धातु पिघलाना"
+    ],
+    "answer": 2,
+    "explanation": "आयन दोनों अर्ध-सेलों में आवेश के असंतुलन को रोकते हैं।"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "DNA की शर्करा कौन सी है?",
+    "options": [
+      "राइबोस",
+      "ग्लूकोस",
+      "डीऑक्सीराइबोस",
+      "फ्रक्टोस"
+    ],
+    "answer": 3,
+    "explanation": "DNA में 2-डीऑक्सीराइबोस और RNA में राइबोस होता है।"
+  },
+  {
+    "subject": "English",
+    "question": "She has lived here ___ 2020.",
+    "options": [
+      "for",
+      "since",
+      "from",
+      "during"
+    ],
+    "answer": 2,
+    "explanation": "Present perfect में शुरुआत का निश्चित समय बताने के लिए since लगता है।"
+  },
+  {
+    "subject": "English",
+    "question": "He is ___ honest man.",
+    "options": [
+      "a",
+      "the only",
+      "no article",
+      "an"
+    ],
+    "answer": 4,
+    "explanation": "Honest में h मौन है। पहली ध्वनि स्वर है।"
+  },
+  {
+    "subject": "English",
+    "question": "Neither of the two answers ___ correct. (formal English)",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": 1,
+    "explanation": "Formal usage में neither यहाँ singular है।"
+  },
+  {
+    "subject": "English",
+    "question": "Choose the passive form of “Riya wrote the letter.”",
+    "options": [
+      "Riya was writing the letter.",
+      "The letter is written by Riya.",
+      "The letter was written by Riya.",
+      "The letter has written Riya."
+    ],
+    "answer": 3,
+    "explanation": "Simple past passive में was या were के बाद past participle आता है।"
+  },
+  {
+    "subject": "English",
+    "question": "If I had known, I ___ helped you.",
+    "options": [
+      "will have",
+      "would have",
+      "would",
+      "can"
+    ],
+    "answer": 2,
+    "explanation": "Third conditional में had + V3 के साथ would have + V3 लगता है।"
+  },
+  {
+    "subject": "English",
+    "question": "You ___ obey traffic rules. (obligation)",
+    "options": [
+      "might",
+      "could",
+      "must",
+      "may"
+    ],
+    "answer": 3,
+    "explanation": "Must यहाँ अनिवार्यता बताता है।"
+  },
+  {
+    "subject": "English",
+    "question": "Who teaches the last French lesson in The Last Lesson?",
+    "options": [
+      "M. Hamel",
+      "Franz",
+      "Hauser",
+      "Wachter"
+    ],
+    "answer": 1,
+    "explanation": "M. Hamel is the teacher. Franz narrates the story."
+  },
+  {
+    "subject": "English",
+    "question": "What does the peddler compare the world to in The Rattrap?",
+    "options": [
+      "A garden",
+      "A school",
+      "A road",
+      "A rattrap"
+    ],
+    "answer": 4,
+    "explanation": "He sees material temptations as bait that traps people."
+  },
+  {
+    "subject": "English",
+    "question": "In Going Places, who is Sophie’s elder brother?",
+    "options": [
+      "Danny Casey",
+      "Geoff",
+      "Frank",
+      "Jansie"
+    ],
+    "answer": 2,
+    "explanation": "Geoff is the apprentice mechanic Sophie confides in."
+  },
+  {
+    "subject": "English",
+    "question": "In My Mother at Sixty-six, what is the mother’s face compared to near the end?",
+    "options": [
+      "A rising sun",
+      "A tree",
+      "A late winter’s moon",
+      "A cloud"
+    ],
+    "answer": 3,
+    "explanation": "The pale moon suggests fading strength and old age."
+  },
+  {
+    "subject": "Physics",
+    "question": "विद्युत धारिता का SI मात्रक क्या है?",
+    "options": [
+      "ओम",
+      "फैरड",
+      "टेस्ला",
+      "कूलॉम"
+    ],
+    "answer": 2,
+    "explanation": "एक वोल्ट पर एक कूलॉम आवेश एक फैरड धारिता देता है।"
+  },
+  {
+    "subject": "Physics",
+    "question": "निर्वात में विद्युतचुंबकीय तरंग का प्रकार क्या है?",
+    "options": [
+      "अनुदैर्ध्य",
+      "स्थिर ही",
+      "अनुप्रस्थ",
+      "ध्वनि तरंग"
+    ],
+    "answer": 3,
+    "explanation": "विद्युत और चुंबकीय क्षेत्र दोनों संचरण दिशा के लंबवत हैं।"
+  },
+  {
+    "subject": "Biology",
+    "question": "मानव में निषेचन के बाद बनने वाली पहली कोशिका क्या है?",
+    "options": [
+      "युग्मनज",
+      "अंडाणु",
+      "शुक्राणु",
+      "मोरुला"
+    ],
+    "answer": 1,
+    "explanation": "नर और मादा युग्मकों के मिलने से द्विगुणित युग्मनज बनता है।"
+  },
+  {
+    "subject": "Biology",
+    "question": "मेंडल के एकसंकर संकरण में पूर्ण प्रभाविता पर F₂ का लक्षण अनुपात क्या है?",
+    "options": [
+      "1:1",
+      "1:2:1",
+      "9:3:3:1",
+      "3:1"
+    ],
+    "answer": 4,
+    "explanation": "चार में से तीन में प्रभावी और एक में अप्रभावी लक्षण दिखता है।"
+  },
+  {
+    "subject": "NSQF IT",
+    "question": "SQL में समूहों पर शर्त लगाने के लिए क्या लगाते हैं?",
+    "options": [
+      "ORDER BY",
+      "WHERE",
+      "HAVING",
+      "INSERT"
+    ],
+    "answer": 3,
+    "explanation": "WHERE पंक्तियों को और HAVING बने हुए समूहों को छाँटता है।"
+  },
+  {
+    "subject": "NSQF IT",
+    "question": "तालिका में पंक्तियों की संख्या क्या कहलाती है?",
+    "options": [
+      "Degree",
+      "Cardinality",
+      "Attribute",
+      "Domain"
+    ],
+    "answer": 2,
+    "explanation": "Cardinality पंक्तियों की संख्या है और degree स्तंभों की।"
+  }
+]

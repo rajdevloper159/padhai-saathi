@@ -31,3 +31,12 @@ python -m unittest discover -s tests
 ```
 
 Saare tests pass hone chahiye.
+
+
+## Content review and release
+
+- Use original wording. Include the textbook title, chapter and section supporting your answer in the pull request. Flag practice material clearly. Do not label a question as a past paper item without a verifiable paper reference.
+- Check that exactly one option is correct. Mention circuit type, units or grammar context where the answer depends on an assumption.
+- Use the same subject spelling in all three JSON files. New subjects need at least ten questions, one flashcard and one topic. Avoid duplicate prompts because progress uses the subject and prompt as a key.
+- Run `python build.py` **before testing** and include the regenerated index.html. Never commit personal progress files.
+- Maintainers should check the reference, review the generated change, run the checks in README and try the offline file on a narrow screen before tagging a release. Document any changes to progress keys.

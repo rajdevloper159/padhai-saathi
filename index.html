@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="hi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PadhaiSaathi • कक्षा 12</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0b1120;--card:#151e31;--line:#2c3950;--green:#71e6bd;--text:#f4f7ff;--muted:#b1bfd6}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,sans-serif}
+main{width:min(900px,92%);margin:26px auto}
+header,.row,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{margin-bottom:26px;font-size:22px;font-weight:800}
+span,small,footer{color:var(--muted);font-size:14px}
+b,.accent{color:var(--green)}
+button,select,input{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 15px;cursor:pointer}
+button:hover:not(:disabled),select:hover{border-color:var(--green)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffd28a}
+button:disabled{cursor:default}
+.primary,nav [aria-pressed=true]{background:var(--green);color:#092921;border-color:transparent;font-weight:700}
+.hero{background:linear-gradient(115deg,#163e43,#182c43);border:1px solid #28525b;border-radius:23px;padding:clamp(18px,4vw,35px);position:relative;overflow:hidden}
+svg{position:absolute;width:31%;right:2%;top:5%;height:90%}
+h1,h2,p{margin:10px 0 16px}
+h1{font-size:clamp(26px,4vw,38px)}
+h2{font-size:22px;line-height:1.5}
+nav{margin:22px 0;gap:7px}
+nav button{flex:auto;font-size:16px;padding:10px}
+.panel{padding:clamp(16px,3vw,28px);border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.option{text-align:left;background:var(--bg);display:flex;align-items:center;gap:12px}
+.option span{border:1px solid var(--line);padding:3px 10px;border-radius:8px}
+.good{background:#123936;border-color:var(--green)}
+.bad{background:#49222f;border-color:#ff93a1}
+progress{width:100%;height:9px;accent-color:var(--green)}
+label{display:block;padding:12px 0}
+input[type=checkbox]{width:20px;height:20px;vertical-align:middle;margin-right:12px;accent-color:var(--green)}
+label:has(:checked){text-decoration:line-through;color:var(--muted)}
+input[type=number]{display:block;width:100%;margin-top:6px;background:var(--bg)}
+footer{margin:22px 0;text-align:center}
+#warning{color:#ffcf8a}
+@media(max-width:600px){.grid{grid-template-columns:1fr;gap:8px}header{font-size:19px}main{margin:16px auto}select{font-size:16px}svg{width:25%;right:0;top:-12%}nav{margin:14px 0}nav button{font-size:15px;padding:10px 6px}h2{font-size:20px}.hero small{display:block;max-width:72%}}
+</style>
+<main>
+<header><div>Padhai<b>Saathi</b></div><select id="subject" aria-label="विषय"></select></header>
+<section class="hero">
+<small class="accent">MP BOARD &nbsp; / &nbsp; कक्षा 12</small>
+<h1 id="heading"></h1>
+<small id="stats"></small>
+<svg aria-hidden="true" viewBox="0 0 220 160" fill="none">
+<circle cx="110" cy="80" r="70" fill="#38767b" opacity=".35"/>
+<g transform="rotate(-12 110 80)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M26 49L110 63L194 49V132L110 146L26 132Z" fill="#49cba1"/>
+<path d="M110 138Q81 116 33 122V36Q76 24 110 51Q144 24 187 36V122Q141 116 110 138" fill="#fff2ce"/>
+<path d="M110 138V51Q144 24 187 36V122Q141 116 110 138" fill="#c0eee0"/>
+<path d="M48 56Q72 52 95 66M48 75Q72 71 95 85M48 94Q72 90 95 104M125 66Q146 51 172 56M125 85Q146 70 172 75" stroke="#427780" stroke-width="5"/>
+<path d="M145 35V91L156 80L167 91V33" fill="#ff9269"/>
+</g><path d="M44 4L49 18L63 23L49 28L44 42L39 28L25 23L39 18Z" fill="#ffdb81"/><circle cx="198" cy="18" r="5" fill="#72e5bb"/>
+</svg></section>
+<nav aria-label="अभ्यास"></nav>
+<div id="warning" role="alert"></div>
+<section class="panel" id="view" aria-live="polite"></section>
+<footer>अभ्यास सामग्री • प्रगति इसी ब्राउज़र में रहती है • कोई लॉगिन नहीं</footer>
+</main>
+<script>
+'use strict';
+const bank = {"questions": [{"answer": 1, "explanation": "DBMS data ko store, manage aur retrieve karne ka system hai.", "options": ["Database Management System", "Data Backup Management Software", "Digital Book Management System", "Database Making System"], "question": "DBMS ka poora naam kya hai?", "subject": "NSQF IT"}, {"answer": 2, "explanation": "GRANT permission deta hai, REVOKE wapas leta hai.", "options": ["REVOKE", "GRANT", "DELETE", "SELECT"], "question": "SQL mein permission dene ki command kaunsi hai?", "subject": "NSQF IT"}, {"answer": 2, "explanation": "Black Box mein bahar se input-output check hota hai.", "options": ["White Box", "Black Box", "Unit", "Integration"], "question": "ATM se output check karna, bina code dekhe, kaunsi testing hai?", "subject": "NSQF IT"}, {"answer": 3, "explanation": "White Box mein andar ka code dekhkar testing hoti hai.", "options": ["Black Box", "Acceptance", "White Box", "System"], "question": "Code kholkar har line check karna kaunsi testing hai?", "subject": "NSQF IT"}, {"answer": 2, "explanation": "Har pass mein bache hue mein se sabse chhota aage aata hai.", "options": ["Sabse bada aakhir mein", "Sabse chhota chun kar aage", "List ulti karna", "Do list jodna"], "question": "Selection Sort mein pehle kya hota hai?", "subject": "NSQF IT"}, {"answer": 2, "explanation": "Last In, First Out. PUSH daalta hai, POP nikaalta hai.", "options": ["FIFO", "LIFO", "Random", "Alphabetical"], "question": "Stack kis principle par kaam karta hai?", "subject": "NSQF IT"}, {"answer": 3, "explanation": "r read, w write, a append.", "options": ["w", "a", "r", "x"], "question": "Python mein file padhne ka mode kaunsa hai?", "subject": "NSQF IT"}, {"answer": 1, "explanation": "Risky code try mein, error wala code except mein.", "options": ["try/except", "if/else", "for/while", "def/return"], "question": "Python mein error sambhalne ka block kaunsa hai?", "subject": "NSQF IT"}, {"answer": 1, "explanation": "AIDS, HIV (Human Immunodeficiency Virus) से होता है।", "options": ["HIV", "HBV", "Polio virus", "Influenza virus"], "question": "AIDS किस वायरस से होता है?", "subject": "Biology"}, {"answer": 2, "explanation": "Taq polymerase गरम तापमान पर भी काम करता है।", "options": ["लाइगेज़", "टैक पॉलीमरेज़", "एमाइलेज़", "लाइपेज़"], "question": "PCR में DNA की नई लड़ी बनाने वाला एंजाइम कौनसा है?", "subject": "Biology"}, {"answer": 2, "explanation": "Pollination में परागकण anther से stigma तक पहुँचता है।", "options": ["बीज बनना", "परागकण का वर्तिकाग्र तक पहुँचना", "फल पकना", "जड़ बढ़ना"], "question": "परागण (Pollination) का अर्थ है?", "subject": "Biology"}, {"answer": 2, "explanation": "बायोगैस में मुख्यतः मीथेन होती है, इसलिए वह जलती है।", "options": ["ऑक्सीजन", "मीथेन", "नाइट्रोजन", "हाइड्रोजन"], "question": "बायोगैस में सबसे ज़्यादा कौनसी गैस होती है?", "subject": "Biology"}, {"answer": 2, "explanation": "Copper-T एक अस्थायी अंतर्गर्भाशयी उपाय है।", "options": ["नसबंदी", "कॉपर-T", "गर्भाशय निकालना", "कोई नहीं"], "question": "गर्भनिरोधक का अस्थायी उपाय कौनसा है?", "subject": "Biology"}, {"answer": 3, "explanation": "उत्पादक सबसे नीचे होते हैं, ऊर्जा ऊपर जाते-जाते घटती है।", "options": ["शेर", "हिरण", "उत्पादक (पौधे)", "लोमड़ी"], "question": "ऊर्जा पिरामिड में सबसे नीचे कौन होते हैं?", "subject": "Biology"}, {"answer": 1, "explanation": "Lactobacillus दूध को दही में बदलता है।", "options": ["लैक्टोबैसिलस", "राइज़ोबियम", "एज़ोटोबैक्टर", "क्लॉस्ट्रिडियम"], "question": "दही जमाने में कौनसा जीवाणु मदद करता है?", "subject": "Biology"}, {"answer": 1, "explanation": "MTP का अर्थ है चिकित्सीय गर्भसमापन।", "options": ["Medical Termination of Pregnancy", "Monthly Test Program", "Medical Treatment Plan", "Mother Training Program"], "question": "MTP का पूरा नाम क्या है?", "subject": "Biology"}, {"answer": 2, "explanation": "Rectifier AC को DC में बदलता है।", "options": ["DC को AC बनाता है", "AC को DC बनाता है", "वोल्टेज बढ़ाता है", "धारा रोकता है"], "question": "दिष्टकारी (Rectifier) क्या करता है?", "subject": "Physics"}, {"answer": 2, "explanation": "सेंटर-टैप परिपथ में दो डायोड बारी-बारी से चालन करते हैं। ब्रिज परिपथ में चार होते हैं।", "options": ["1", "2", "3", "4"], "question": "सेंटर-टैप ट्रांसफॉर्मर वाले पारंपरिक पूर्ण-तरंग दिष्टकारी में कितने डायोड होते हैं?", "subject": "Physics"}, {"answer": 2, "explanation": "बदलता flux चाहिए, जो सिर्फ़ AC देता है।", "options": ["सिर्फ़ DC", "सिर्फ़ AC", "दोनों पर", "किसी पर नहीं"], "question": "ट्रांसफॉर्मर किस पर काम करता है?", "subject": "Physics"}, {"answer": 2, "explanation": "TIR के लिए सघन से हल्का माध्यम और कोण क्रांतिक कोण से बड़ा चाहिए।", "options": ["हल्के से सघन माध्यम में", "सघन से हल्के माध्यम में, क्रांतिक कोण से बड़े कोण पर", "हर कोण पर", "केवल दर्पण में"], "question": "पूर्ण आंतरिक परावर्तन कब होता है?", "subject": "Physics"}, {"answer": 2, "explanation": "Einstein ने photon की धारणा से इसे समझाया।", "options": ["न्यूटन", "आइंस्टीन", "बोर", "रदरफोर्ड"], "question": "प्रकाश-विद्युत प्रभाव किसने समझाया?", "subject": "Physics"}, {"answer": 2, "explanation": "Forward bias में अवक्षय परत पतली होती है और धारा बहती है।", "options": ["धारा रुक जाती है", "धारा आसानी से बहती है", "डायोड जल जाता है", "कुछ नहीं होता"], "question": "PN संधि में अग्र अभिनति (Forward Bias) में क्या होता है?", "subject": "Physics"}, {"answer": 1, "explanation": "Wheatstone bridge अज्ञात resistance मापता है।", "options": ["अज्ञात प्रतिरोध मापने", "तापमान मापने", "धारा बढ़ाने", "प्रकाश मापने"], "question": "व्हीटस्टोन सेतु किसके लिए उपयोग होता है?", "subject": "Physics"}, {"answer": 1, "explanation": "प्रेरित धारा अपने कारण का विरोध करती है।", "options": ["प्रेरित धारा की दिशा", "ध्वनि की चाल", "ऊष्मा", "दाब"], "question": "लेंज़ का नियम किससे संबंधित है?", "subject": "Physics"}, {"subject": "Chemistry", "question": "मोललता में विलेय के मोल किससे भाग देते हैं?", "options": ["विलयन का आयतन (L)", "विलायक का द्रव्यमान (kg)", "विलेय का द्रव्यमान (g)", "विलयन का द्रव्यमान (kg)"], "answer": 2, "explanation": "मोललता प्रति किलोग्राम विलायक में विलेय के मोल है।"}, {"subject": "Chemistry", "question": "आदर्श विलयन में घटक A का आंशिक वाष्प दाब क्या है?", "options": ["xₐ p°ₐ", "p°ₐ + xₐ", "p°ₐ − xₐ", "केवल xₐ"], "answer": 1, "explanation": "राउल्ट के नियम में शुद्ध घटक के वाष्प दाब को उसके मोल अंश से गुणा करते हैं।"}, {"subject": "Chemistry", "question": "गैल्वैनिक सेल में ऑक्सीकरण कहाँ होता है?", "options": ["कैथोड", "लवण सेतु", "ऐनोड", "वोल्टमीटर"], "answer": 3, "explanation": "ऐनोड पर पदार्थ इलेक्ट्रॉन त्यागता है।"}, {"subject": "Chemistry", "question": "प्रथम कोटि अभिक्रिया के वेग स्थिरांक की इकाई कौन सी है यदि समय सेकंड में हो?", "options": ["mol L⁻¹ s⁻¹", "L mol⁻¹ s⁻¹", "s", "s⁻¹"], "answer": 4, "explanation": "वेग को सांद्रता से भाग देने पर समय का व्युत्क्रम बचता है।"}, {"subject": "Chemistry", "question": "उत्प्रेरक वैकल्पिक मार्ग देकर किसे घटाता है?", "options": ["सक्रियण ऊर्जा", "साम्य स्थिरांक", "उत्पाद का मोलर द्रव्यमान", "अभिक्रिया का एन्थैल्पी परिवर्तन"], "answer": 1, "explanation": "कम ऊर्जा बाधा वाले मार्ग से अभिक्रिया तेज होती है।"}, {"subject": "Chemistry", "question": "[Co(NH₃)₆]³⁺ में Co की ऑक्सीकरण अवस्था क्या है?", "options": ["+1", "+2", "+3", "+6"], "answer": 3, "explanation": "NH₃ उदासीन है, इसलिए संकुल का पूरा आवेश Co की ऑक्सीकरण अवस्था देता है।"}, {"subject": "Chemistry", "question": "प्रोटीन में अमीनो अम्लों को कौन सा बंध जोड़ता है?", "options": ["ग्लाइकोसिडिक", "पेप्टाइड", "फॉस्फोडाइएस्टर", "आयनिक"], "answer": 2, "explanation": "एक अमीनो अम्ल का कार्बोक्सिल समूह दूसरे के अमीनो समूह से –CO–NH– कड़ी बनाता है।"}, {"subject": "Chemistry", "question": "कौन सा ऐल्डिहाइड कैनिज़ारो अभिक्रिया देता है?", "options": ["एथेनैल", "प्रोपेनैल", "ब्यूटेनैल", "मेथेनैल"], "answer": 4, "explanation": "मेथेनैल में अल्फा हाइड्रोजन नहीं होता।"}, {"subject": "Chemistry", "question": "लवण सेतु का मुख्य काम क्या है?", "options": ["इलेक्ट्रॉन बनाना", "आयनों के प्रवाह से विद्युत उदासीनता बनाए रखना", "ताप बढ़ाना", "धातु पिघलाना"], "answer": 2, "explanation": "आयन दोनों अर्ध-सेलों में आवेश के असंतुलन को रोकते हैं।"}, {"subject": "Chemistry", "question": "DNA की शर्करा कौन सी है?", "options": ["राइबोस", "ग्लूकोस", "डीऑक्सीराइबोस", "फ्रक्टोस"], "answer": 3, "explanation": "DNA में 2-डीऑक्सीराइबोस और RNA में राइबोस होता है।"}, {"subject": "English", "question": "She has lived here ___ 2020.", "options": ["for", "since", "from", "during"], "answer": 2, "explanation": "Present perfect में शुरुआत का निश्चित समय बताने के लिए since लगता है।"}, {"subject": "English", "question": "He is ___ honest man.", "options": ["a", "the only", "no article", "an"], "answer": 4, "explanation": "Honest में h मौन है। पहली ध्वनि स्वर है।"}, {"subject": "English", "question": "Neither of the two answers ___ correct. (formal English)", "options": ["is", "are", "were", "have"], "answer": 1, "explanation": "Formal usage में neither यहाँ singular है।"}, {"subject": "English", "question": "Choose the passive form of “Riya wrote the letter.”", "options": ["Riya was writing the letter.", "The letter is written by Riya.", "The letter was written by Riya.", "The letter has written Riya."], "answer": 3, "explanation": "Simple past passive में was या were के बाद past participle आता है।"}, {"subject": "English", "question": "If I had known, I ___ helped you.", "options": ["will have", "would have", "would", "can"], "answer": 2, "explanation": "Third conditional में had + V3 के साथ would have + V3 लगता है।"}, {"subject": "English", "question": "You ___ obey traffic rules. (obligation)", "options": ["might", "could", "must", "may"], "answer": 3, "explanation": "Must यहाँ अनिवार्यता बताता है।"}, {"subject": "English", "question": "Who teaches the last French lesson in The Last Lesson?", "options": ["M. Hamel", "Franz", "Hauser", "Wachter"], "answer": 1, "explanation": "M. Hamel is the teacher. Franz narrates the story."}, {"subject": "English", "question": "What does the peddler compare the world to in The Rattrap?", "options": ["A garden", "A school", "A road", "A rattrap"], "answer": 4, "explanation": "He sees material temptations as bait that traps people."}, {"subject": "English", "question": "In Going Places, who is Sophie’s elder brother?", "options": ["Danny Casey", "Geoff", "Frank", "Jansie"], "answer": 2, "explanation": "Geoff is the apprentice mechanic Sophie confides in."}, {"subject": "English", "question": "In My Mother at Sixty-six, what is the mother’s face compared to near the end?", "options": ["A rising sun", "A tree", "A late winter’s moon", "A cloud"], "answer": 3, "explanation": "The pale moon suggests fading strength and old age."}, {"subject": "Physics", "question": "विद्युत धारिता का SI मात्रक क्या है?", "options": ["ओम", "फैरड", "टेस्ला", "कूलॉम"], "answer": 2, "explanation": "एक वोल्ट पर एक कूलॉम आवेश एक फैरड धारिता देता है।"}, {"subject": "Physics", "question": "निर्वात में विद्युतचुंबकीय तरंग का प्रकार क्या है?", "options": ["अनुदैर्ध्य", "स्थिर ही", "अनुप्रस्थ", "ध्वनि तरंग"], "answer": 3, "explanation": "विद्युत और चुंबकीय क्षेत्र दोनों संचरण दिशा के लंबवत हैं।"}, {"subject": "Biology", "question": "मानव में निषेचन के बाद बनने वाली पहली कोशिका क्या है?", "options": ["युग्मनज", "अंडाणु", "शुक्राणु", "मोरुला"], "answer": 1, "explanation": "नर और मादा युग्मकों के मिलने से द्विगुणित युग्मनज बनता है।"}, {"subject": "Biology", "question": "मेंडल के एकसंकर संकरण में पूर्ण प्रभाविता पर F₂ का लक्षण अनुपात क्या है?", "options": ["1:1", "1:2:1", "9:3:3:1", "3:1"], "answer": 4, "explanation": "चार में से तीन में प्रभावी और एक में अप्रभावी लक्षण दिखता है।"}, {"subject": "NSQF IT", "question": "SQL में समूहों पर शर्त लगाने के लिए क्या लगाते हैं?", "options": ["ORDER BY", "WHERE", "HAVING", "INSERT"], "answer": 3, "explanation": "WHERE पंक्तियों को और HAVING बने हुए समूहों को छाँटता है।"}, {"subject": "NSQF IT", "question": "तालिका में पंक्तियों की संख्या क्या कहलाती है?", "options": ["Degree", "Cardinality", "Attribute", "Domain"], "answer": 2, "explanation": "Cardinality पंक्तियों की संख्या है और degree स्तंभों की।"}], "flashcards": [{"back": "Black = बाहर से input-output जाँच, code नहीं दिखता। White = अंदर का code खोलकर हर line/path जाँच।", "front": "Black Box vs White Box Testing?", "subject": "NSQF IT"}, {"back": "LIFO - Last In, First Out. PUSH से डालते हैं, POP से निकालते हैं।", "front": "Stack का सिद्धांत?", "subject": "NSQF IT"}, {"back": "GRANT permission देता है, REVOKE permission वापस लेता है।", "front": "GRANT और REVOKE?", "subject": "NSQF IT"}, {"back": "पूरी list में सबसे छोटा element चुनकर सबसे आगे रखो, फिर बचे हुए में यही दोहराओ।", "front": "Selection Sort का पहला कदम?", "subject": "NSQF IT"}, {"back": "1) गरम करके DNA खोलना, 2) ठंडा करके primer जोड़ना, 3) फिर गरम करके नई लड़ी बनाना।", "front": "PCR के तीन चरण?", "subject": "Biology"}, {"back": "HIV virus से। बचाव: सुरक्षित संबंध, साफ़ सुई, जाँचा हुआ रक्त।", "front": "AIDS किससे होता है?", "subject": "Biology"}, {"back": "AC को स्पंदित DC में बदलता है। अर्ध-तरंग में 1, सेंटर-टैप पूर्ण-तरंग में 2 और ब्रिज में 4 डायोड होते हैं।", "front": "दिष्टकारी (Rectifier) क्या करता है?", "subject": "Physics"}, {"back": "DC में flux नहीं बदलता, इसलिए प्रेरित EMF नहीं बनता। ट्रांसफॉर्मर सिर्फ़ AC पर चलता है।", "front": "ट्रांसफॉर्मर DC पर क्यों नहीं चलता?", "subject": "Physics"}, {"subject": "Chemistry", "front": "मोलरता और मोललता में अंतर?", "back": "मोलरता प्रति लीटर विलयन में मोल है। मोललता प्रति किलोग्राम विलायक में मोल है।"}, {"subject": "Chemistry", "front": "प्रथम कोटि का अर्धायु काल?", "back": "t½ = 0.693/k। यह प्रारंभिक सांद्रता पर निर्भर नहीं करता।"}, {"subject": "English", "front": "Since और for कब लगाएँ?", "back": "Since Monday बताता है कब से। For two days बताता है कितने समय से।"}, {"subject": "English", "front": "Simple past को passive में कैसे बदलें?", "back": "Object + was/were + past participle. They opened the gates → The gates were opened."}, {"subject": "Physics", "front": "लेंज़ का नियम क्या कहता है?", "back": "प्रेरित धारा की दिशा उस चुंबकीय फ्लक्स परिवर्तन का विरोध करती है जिससे वह उत्पन्न हुई।"}, {"subject": "Biology", "front": "परागण और निषेचन में अंतर?", "back": "परागण परागकण का वर्तिकाग्र तक पहुँचना है। निषेचन में नर और मादा युग्मक मिलते हैं।"}], "topics": {"Biology": ["मानव स्वास्थ्य और रोग (AIDS, कैंसर)", "जनन स्वास्थ्य", "परागण (Pollination)", "पारिस्थितिकी और बायोगैस", "PCR (Polymerase Chain Reaction)", "सूक्ष्मजीव (Microbes)", "आनुवंशिकी (Genetics) - सबसे आखिर में"], "NSQF IT": ["DBMS aur SQL (GRANT / REVOKE)", "Black Box vs White Box Testing", "Selection Sort", "Stack: PUSH, POP, LIFO", "Python file handling (r / w / a)", "Python try/except", "SRS", "IPR", "IoT", "SDLC"], "Physics": ["PN संधि डायोड और दिष्टकारी (Rectifier)", "ट्रांसफॉर्मर (Transformer)", "पूर्ण आंतरिक परावर्तन (Total Internal Reflection)", "प्रकाश-विद्युत प्रभाव (Photoelectric Effect)", "विद्युतचुंबकीय तरंगें (EM Waves)", "फैराडे और लेंज़ के नियम", "अर्धचालक (Semiconductors)", "व्हीटस्टोन सेतु (Wheatstone Bridge)"], "Chemistry": ["विलयन", "वैद्युतरसायन", "रासायनिक बलगतिकी", "उपसहसंयोजन यौगिक", "ऐल्डिहाइड", "जैव अणु"], "English": ["Articles and prepositions", "Tenses and modals", "Voice", "The Last Lesson", "The Rattrap", "Going Places", "My Mother at Sixty-six"]}};
+</script>
+<script>const $ = id => document.getElementById(id);
+const picker = $('subject');
+const view = $('view');
+const storageKey = 'padhai-saathi.v1';
+const tabs = ['क्विज़', 'गलतियाँ', 'कार्ड', 'टॉपिक', 'लक्ष्य'];
+const delays = [1, 3, 7, 14, 30];
+let state = {};
+function warn() {
+  $('warning').textContent = 'प्रगति सेव नहीं हो सकी। अभी इसी सत्र में अभ्यास कर सकते हैं।';
+}
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (saved && typeof saved === 'object' && !Array.isArray(saved)) state = saved;
+} catch { warn(); }
+
+function save() {
+  try { localStorage.setItem(storageKey, JSON.stringify(state)); }
+  catch { warn(); }
+  stats();
+}
+function element(tag, text, parent = view, style = '') {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  node.className = style;
+  parent.append(node);
+  return node;
+}
+function button(text, action, parent = view, style = 'primary') {
+  const node = element('button', text, parent, style);
+  node.onclick = action;
+  return node;
+}
+function key(item) {
+  return JSON.stringify([picker.value, item]);
+}
+function selected(items) {
+  return items.filter(item => item.subject === picker.value);
+}
+function stats() {
+  const questions = selected(bank.questions);
+  const count = status => questions.filter(q => state[key(q.question)] === status).length;
+  const topics = bank.topics[picker.value];
+  const done = topics.filter(t => state[key('topic:' + t)]).length;
+  $('heading').textContent = picker.value;
+  $('stats').textContent = count('right') + '/' + questions.length + ' सही  ·  ' +
+    count('wrong') + ' गलतियाँ  ·  ' + done + '/' + topics.length + ' टॉपिक पूरे';
+}
+function quiz(review) {
+  const queue = selected(bank.questions).filter(q => !review || state[key(q.question)] === 'wrong');
+  if (!queue.length) {
+    element('h2', 'अभी कोई गलती बाकी नहीं है।');
+    button('क्विज़ शुरू करें', () => openTab(0));
+    return;
+  }
+  for (let i = queue.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [queue[i], queue[j]] = [queue[j], queue[i]];
+  }
+  let index = 0, score = 0;
+  function ask() {
+    view.replaceChildren();
+    if (index === queue.length) {
+      element('h2', 'इस राउंड में ' + score + '/' + index + ' सही');
+      button(score < index ? 'गलतियाँ सुधारें' : 'फिर से खेलें', () => openTab(score < index ? 1 : 0));
+      return;
+    }
+    const q = queue[index];
+    element('small', 'सवाल ' + (index + 1) + ' / ' + queue.length + '   •   स्कोर ' + score);
+    const bar = element('progress', '');
+    bar.max = queue.length;
+    bar.value = index;
+    bar.setAttribute('aria-label', 'पूरे किए सवाल');
+    element('h2', q.question);
+    const grid = element('div', '', view, 'grid');
+    q.options.forEach((answer, i) => {
+      const choice = button('', () => {
+        const correct = i + 1 === q.answer;
+        if (correct) score++;
+        state[key(q.question)] = correct ? 'right' : 'wrong';
+        save();
+        for (const option of grid.children) option.disabled = true;
+        grid.children[q.answer - 1].classList.add('good');
+        if (!correct) choice.classList.add('bad');
+        bar.value = ++index;
+        element('strong', correct ? 'बिल्कुल सही!' : 'सही उत्तर — ' + q.options[q.answer - 1]);
+        element('p', q.explanation);
+        button(index === queue.length ? 'स्कोर देखें' : 'अगला सवाल →', ask).focus();
+      }, grid, 'option');
+      element('span', 'ABCD'[i], choice);
+      choice.append(answer);
+    });
+  }
+  ask();
+}
+function cards() {
+  const deck = selected(bank.flashcards);
+  const record = card => state[key('card:' + card.front)] || {due: 0, level: 0};
+  const due = deck.filter(card => record(card).due <= Date.now());
+  function show() {
+    view.replaceChildren();
+    if (!due.length) {
+      element('h2', 'आज के कार्ड पूरे हुए।');
+      const next = Math.min(...deck.map(card => record(card).due));
+      element('p', 'अगला रिवीजन ' + new Date(next).toLocaleString('hi-IN'));
+      return;
+    }
+    const card = due.shift();
+    const level = record(card).level;
+    element('small', 'आज बाकी • ' + (due.length + 1));
+    element('h2', card.front);
+    const reveal = button('उत्तर देखें', () => {
+      reveal.remove();
+      element('p', card.back);
+      const row = element('div', '', view, 'row');
+      function rate(known) {
+        state[key('card:' + card.front)] = {
+          due: Date.now() + (known ? delays[level] * 86400000 : 600000),
+          level: known ? Math.min(level + 1, delays.length - 1) : 0
+        };
+        save();
+        show();
+      }
+      button('फिर पढ़ें • 10 मिनट', () => rate(false), row, '');
+      button('याद है • ' + delays[level] + ' दिन', () => rate(true), row);
+    });
+  }
+  show();
+}
+function topics() {
+  element('h2', 'जो टॉपिक तैयार हैं, उन्हें चुनें');
+  for (const topic of bank.topics[picker.value]) {
+    const label = element('label', '');
+    const box = element('input', '', label);
+    box.type = 'checkbox';
+    const id = key('topic:' + topic);
+    box.checked = !!state[id];
+    box.onchange = () => { state[id] = box.checked; save(); };
+    label.append(topic);
+  }
+}
+function planner() {
+  element('h2', 'लिखित भाग में कितने अंक चाहिए?');
+  element('small', 'उदाहरण के अंक दिए हैं। अपने पेपर के अनुसार बदलें।');
+  const inputs = ['लक्ष्य', 'अनुमानित ऑब्जेक्टिव अंक', 'लिखित भाग के कुल अंक'].map((name, i) => {
+    const field = element('input', '', element('label', name));
+    field.type = 'number';
+    field.min = 0;
+    field.required = true;
+    field.value = [60, 28, 42][i];
+    field.oninput = calculate;
+    return field;
+  });
+  const result = element('b', '');
+  function calculate() {
+    if (!inputs.every(input => input.validity.valid && Number.isSafeInteger(input.valueAsNumber))) {
+      result.textContent = 'हर खाने में शून्य या उससे बड़ा पूर्ण अंक भरें।';
+      return;
+    }
+    const [target, secure, total] = inputs.map(input => input.valueAsNumber);
+    const need = Math.max(0, target - secure);
+    result.textContent = need > total ? 'लक्ष्य के लिए ' + (need - total) + ' और ऑब्जेक्टिव अंक चाहिए।' :
+      'लिखित भाग में ' + total + ' में से ' + need + ' अंक चाहिए।';
+  }
+  calculate();
+}
+let current = 0;
+const controls = tabs.map((name, i) => button(name, () => openTab(i), document.querySelector('nav'), ''));
+function openTab(i) {
+  current = i;
+  controls.forEach((node, j) => node.setAttribute('aria-pressed', i === j));
+  stats();
+  view.replaceChildren();
+  [() => quiz(false), () => quiz(true), cards, topics, planner][i]();
+}
+for (const name of Object.keys(bank.topics).sort()) element('option', name, picker);
+picker.onchange = () => openTab(current);
+openTab(0);
+</script>
+</html>
